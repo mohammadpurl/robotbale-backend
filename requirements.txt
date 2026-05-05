@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+python-bale-bot
+python-dotenv
